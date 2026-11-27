@@ -1,0 +1,26 @@
+# Renacimiento
+
+> Agencia de automatización con inteligencia artificial para pymes de Argentina y Latinoamérica, con base en Buenos Aires. Fundada por Gaspar Smith. Rediseña procesos manuales y los convierte en sistemas con IA integrados a las herramientas que la empresa ya usa. Todo se hace a medida.
+
+## Qué hace
+
+- Agentes de IA para WhatsApp y postventa: responden consultas, informan el estado del envío y derivan a una persona cuando hace falta.
+- Automatización de cuentas a pagar: lee facturas de mail, WhatsApp o papel, valida el CUIT y las deja listas para aprobar.
+- Lectura de documentos: contratos, remitos y certificados convertidos en datos consultables.
+- CRM y seguimiento: cada conversación registrada con su próximo paso.
+- Selección de personal: CVs leídos, puntuados y ordenados con IA.
+- Reportes automáticos: los números de planillas y sistemas, listos cada semana.
+
+## Cómo trabaja
+
+1. Diagnóstico gratuito de 30 minutos por videollamada.
+2. Alcance y ROI de un cuello de botella concreto.
+3. Prototipo funcionando en días, con datos reales.
+4. Implementación integrada a las herramientas actuales (n8n, Google Sheets, Tienda Nube, Mercado Pago, WhatsApp Business, entre otras).
+5. Entrega documentada y mantenimiento.
+
+## Contacto
+
+- Web: https://renacimiento.agency/
+- Agendar diagnóstico: https://cal.com/gaspar-smith/reunion-30min
+- LinkedIn: https://www.linkedin.com/in/gasparsmith/

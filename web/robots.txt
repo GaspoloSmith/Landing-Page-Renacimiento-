@@ -1,0 +1,33 @@
+# Todos los buscadores y asistentes de IA pueden leer el sitio.
+User-agent: *
+Allow: /
+
+# Asistentes de IA (explícito: ChatGPT, Claude, Gemini, Perplexity)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://renacimiento.agency/sitemap.xml
